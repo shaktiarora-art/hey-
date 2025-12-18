@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Big Cute Teddy</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(#fbe7c6, #f5c16c);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .teddy {
+        position: relative;
+        animation: bounce 3s ease-in-out infinite;
+    }
+
+    /* Head */
+    .head {
+        width: 180px;
+        height: 180px;
+        background: #8b5a2b;
+        border-radius: 50%;
+        position: relative;
+        margin: auto;
+    }
+
+    /* Ears */
+    .ear {
+        width: 70px;
+        height: 70px;
+        background: #8b5a2b;
+        border-radius: 50%;
+        position: absolute;
+        top: -25px;
+    }
+
+    .ear.left { left: -30px; }
+    .ear.right { right: -30px; }
+
+    .ear::after {
+        content: "";
+        width: 40px;
+        height: 40px;
+        background: #c68642;
+        border-radius: 50%;
+        position: absolute;
+        top: 15px;
+        left: 15px;
+    }
+
+    /* Eyes */
+    .eye {
+        width: 18px;
+        height: 18px;
+        background: black;
+        border-radius: 50%;
+        position: absolute;
+        top: 65px;
+    }
+
+    .eye.left { left: 50px; }
+    .eye.right { right: 50px; }
+
+    /* Nose */
+    .nose {
+        width: 30px;
+        height: 22px;
+        background: #4b2e1a;
+        border-radius: 50%;
+        position: absolute;
+        top: 95px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    /* Mouth */
+    .mouth {
+        width: 40px;
+        height: 20px;
+        border-bottom: 3px solid #4b2e1a;
+        border-radius: 0 0 50px 50px;
+        position: absolute;
+        top: 115px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    /* Body */
+    .body {
+        width: 220px;
+        height: 260px;
+        background: #8b5a2b;
+        border-radius: 50%;
+        margin: -20px auto 0;
+        position: relative;
+    }
+
+    /* Hands */
+    .hand {
+        width: 80px;
+        height: 140px;
+        background: #8b5a2b;
+        border-radius: 50%;
+        position: absolute;
+        top: 40px;
+    }
+
+    .hand.left {
+        left: -50px;
+        transform: rotate(-20deg);
+    }
+
+    .hand.right {
+        right: -50px;
+        transform: rotate(20deg);
+    }
+
+    /* Legs */
+    .leg {
+        width: 90px;
+        height: 110px;
+        background: #8b5a2b;
+        border-radius: 50%;
+        position: absolute;
+        bottom: -60px;
+    }
+
+    .leg.left { left: 30px; }
+    .leg.right { right: 30px; }
+
+    /* Bounce animation */
+    @keyframes bounce {
+        0%,100% { transform: translateY(0); }
+        50% { transform: translateY(-20px); }
+    }
+</style>
+</head>
+
+<body>
+
+<div class="teddy">
+    <div class="head">
+        <div class="ear left"></div>
+        <div class="ear right"></div>
+        <div class="eye left"></div>
+        <div class="eye right"></div>
+        <div class="nose"></div>
+        <div class="mouth"></div>
+    </div>
+
+    <div class="body">
+        <div class="hand left"></div>
+        <div class="hand right"></div>
+        <div class="leg left"></div>
+        <div class="leg right"></div>
+    </div>
+</div>
+
+</body>
+</html>
